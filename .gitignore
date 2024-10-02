@@ -11,3 +11,5 @@ site/
 *.vi
 *.zip
 *~
+config.bat
+node_modules
